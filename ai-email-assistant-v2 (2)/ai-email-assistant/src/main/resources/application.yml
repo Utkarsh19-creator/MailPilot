@@ -1,0 +1,73 @@
+server:
+  port: 8080
+  error:
+    include-message: always
+  servlet:
+    session:
+      timeout: 12h
+      cookie:
+        http-only: true
+        same-site: lax
+
+spring:
+  application:
+    name: ai-email-assistant
+  threads:
+    virtual:
+      enabled: true
+  datasource:
+    url: jdbc:h2:file:./data/aimail;AUTO_SERVER=TRUE
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  data:
+    redis:
+      repositories:
+        enabled: false
+      host: localhost
+      port: 6379
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      auto-offset-reset: earliest
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  health:
+    redis:
+      enabled: false   # local profile runs without Redis; the docker profile turns this on
+
+app:
+  demo-enabled: ${APP_DEMO:false}         # demo mailbox is OFF: sign in with Google first
+  google:
+    client-id: ${GOOGLE_CLIENT_ID:}
+    client-secret: ${GOOGLE_CLIENT_SECRET:}
+    redirect-uri: ${GOOGLE_REDIRECT_URI:http://localhost:8080/auth/callback}
+  gmail:
+    push-topic: ${GMAIL_PUSH_TOPIC:}      # projects/<id>/topics/<name>; empty = polling only
+    push-token: ${GMAIL_PUSH_TOKEN:}      # shared secret for the Pub/Sub push URL
+  ai:
+    provider: ${AI_PROVIDER:anthropic}    # anthropic | ollama
+    ollama-url: ${OLLAMA_URL:http://localhost:11434}
+    ollama-model: ${OLLAMA_MODEL:llama3.1}
+  anthropic:
+    api-key: ${ANTHROPIC_API_KEY:}
+    model: ${ANTHROPIC_MODEL:claude-sonnet-5-5}
+  privacy:
+    redact: true                          # strip card numbers, OTPs, Aadhaar, PAN, passwords before any text reaches an LLM
+  # 32 random bytes, base64. If empty, a key file is generated at ./data/enc.key
+  crypto-key: ${EMAIL_APP_ENC_KEY:}
+  redis:
+    enabled: false                        # true in the docker profile
+  kafka:
+    enabled: false                        # false = process mail inline; true = Kafka pipeline
+    topic: mail.ingest
+  sync:
+    interval-ms: 300000
+    max-fetch: 60

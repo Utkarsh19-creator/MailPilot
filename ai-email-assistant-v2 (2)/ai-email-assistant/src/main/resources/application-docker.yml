@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST:postgres}:5432/${POSTGRES_DB:mailpilot}
+    username: ${POSTGRES_USER:mailpilot}
+    password: ${POSTGRES_PASSWORD:mailpilot}
+  data:
+    redis:
+      host: ${REDIS_HOST:redis}
+      port: 6379
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP:kafka:9092}
+
+management:
+  health:
+    redis:
+      enabled: true
+
+app:
+  redis:
+    enabled: true
+  kafka:
+    enabled: true

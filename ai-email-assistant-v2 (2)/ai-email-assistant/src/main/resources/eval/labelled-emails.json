@@ -1,0 +1,291 @@
+[
+ {
+  "from": "Rahul Mehta <rahul@acmecorp.com>",
+  "subject": "Q4 report review Tuesday 3pm",
+  "body": "Can we go through the Q4 report on Tuesday at 3pm? Please send your comments by Monday.",
+  "expected": "IMPORTANT"
+ },
+ {
+  "from": "Priya Sharma <priya.sharma@gmail.com>",
+  "subject": "Dinner on Saturday?",
+  "body": "Are you free for dinner this Saturday around 8? Let me know.",
+  "expected": "IMPORTANT"
+ },
+ {
+  "from": "Amazon.in <shipment-tracking@amazon.in>",
+  "subject": "Your order has shipped",
+  "body": "Your package will arrive tomorrow. Order #402-1234567-8901234.",
+  "expected": "IMPORTANT"
+ },
+ {
+  "from": "Ananya Rao <ananya@techhire.in>",
+  "subject": "Interview invite Thursday 11 AM",
+  "body": "We would like to invite you for a technical interview on Thursday at 11:00 AM on Google Meet. Please confirm.",
+  "expected": "IMPORTANT"
+ },
+ {
+  "from": "Billing <billing@cloudhost.io>",
+  "subject": "Invoice INV-2041 due 15 Jan",
+  "body": "Your invoice INV-2041 of Rs. 24,500.00 is due on 15 Jan 2027. Please pay to avoid interruption.",
+  "expected": "IMPORTANT"
+ },
+ {
+  "from": "Netflix <info@mailer.netflix.com>",
+  "subject": "Your plan renews on 3 Jan 2027",
+  "body": "Your Netflix plan will renew on 3 Jan 2027. Rs. 649.00 will be charged to your card via autopay.",
+  "expected": "IMPORTANT"
+ },
+ {
+  "from": "HDFC Bank Alerts <alerts@hdfcbank.net>",
+  "subject": "Upcoming e-mandate debit",
+  "body": "An e-mandate of Rs. 1,499.00 will be debited from your account on 10 Jan 2027.",
+  "expected": "IMPORTANT"
+ },
+ {
+  "from": "Spotify <no-reply@spotify.com>",
+  "subject": "Your Premium annual subscription renews",
+  "body": "Your annual subscription renews on Jan 15, 2027. $119.88 per year will be charged automatically.",
+  "expected": "IMPORTANT"
+ },
+ {
+  "from": "Adobe <mail@adobe.com>",
+  "subject": "Your free trial ends in 3 days",
+  "body": "Your free trial ends on 4 Jan 2027. After that $54.99 will be billed monthly.",
+  "expected": "IMPORTANT"
+ },
+ {
+  "from": "BESCOM <billing@bescom.org>",
+  "subject": "Electricity bill payment due",
+  "body": "Payment due: Rs. 1,845.00 by 12 Jan 2027. Pay online to avoid disconnection.",
+  "expected": "IMPORTANT"
+ },
+ {
+  "from": "Google <no-reply@accounts.google.com>",
+  "subject": "Security alert: new sign-in",
+  "body": "A new sign-in to your Google Account was detected on a Windows device. If this was you, no action is needed.",
+  "expected": "IMPORTANT"
+ },
+ {
+  "from": "Dr. Kavita Nair <clinic@sunrisehospital.in>",
+  "subject": "Appointment confirmation",
+  "body": "Your appointment is confirmed for Monday 10 AM. Please bring your previous reports.",
+  "expected": "IMPORTANT"
+ },
+ {
+  "from": "IRCTC <ticketadmin@irctc.co.in>",
+  "subject": "Booking confirmed PNR 4521896734",
+  "body": "Your train ticket Bengaluru to Chennai on 20 Dec is confirmed. Coach S4, seat 23.",
+  "expected": "IMPORTANT"
+ },
+ {
+  "from": "Landlord Suresh <suresh.k@gmail.com>",
+  "subject": "Rent for January",
+  "body": "Hi, please transfer the January rent by the 5th. Thanks.",
+  "expected": "IMPORTANT"
+ },
+ {
+  "from": "GitHub <notifications@github.com>",
+  "subject": "Review requested on pull request #42",
+  "body": "Rahul requested your review on pull request #42: Fix payment retry logic.",
+  "expected": "IMPORTANT"
+ },
+ {
+  "from": "Team Lead <lead@startupx.com>",
+  "subject": "Sprint planning moved to 4pm",
+  "body": "Today's sprint planning is moved to 4pm. Please update your tasks before the meeting.",
+  "expected": "IMPORTANT"
+ },
+ {
+  "from": "Rohan Verma <rohan.v@gmail.com>",
+  "subject": "Re: project proposal",
+  "body": "Looks good to me, just change the budget section. Can you send the final version tonight?",
+  "expected": "IMPORTANT"
+ },
+ {
+  "from": "SBI Card <statements@sbicard.com>",
+  "subject": "Your statement is ready",
+  "body": "Total amount due Rs. 8,420.00 payment due date 18 Jan 2027. Pay on time to avoid late fees.",
+  "expected": "IMPORTANT"
+ },
+ {
+  "from": "Myntra <offers@myntra.com>",
+  "subject": "End of season sale up to 60% off",
+  "body": "Flat 60% off plus extra cashback. Limited time offer. Shop now.",
+  "expected": "PROMOTIONAL",
+  "promoTab": true,
+  "unsub": true
+ },
+ {
+  "from": "Zomato <promo@zomato.com>",
+  "subject": "Flat 50% off on your next orders",
+  "body": "Use code FEAST50. Limited time offer.",
+  "expected": "PROMOTIONAL",
+  "promoTab": true,
+  "unsub": true
+ },
+ {
+  "from": "Medium Daily Digest <noreply@medium.com>",
+  "subject": "Stories picked for you",
+  "body": "Here are five stories we think you will enjoy this week.",
+  "expected": "PROMOTIONAL",
+  "unsub": true
+ },
+ {
+  "from": "Udemy <hello@udemy.com>",
+  "subject": "Courses from 449 - sale ends tonight",
+  "body": "Learn Java, AWS and more. Sale ends tonight. Unsubscribe any time.",
+  "expected": "PROMOTIONAL",
+  "promoTab": true,
+  "unsub": true
+ },
+ {
+  "from": "Flipkart <deals@flipkart.com>",
+  "subject": "Big Billion deals are live",
+  "body": "Up to 80% off on electronics. Grab the best deals before they are gone.",
+  "expected": "PROMOTIONAL",
+  "promoTab": true
+ },
+ {
+  "from": "LinkedIn <news@linkedin.com>",
+  "subject": "Jobs you may be interested in",
+  "body": "5 new jobs match your profile. Unsubscribe from job alerts here.",
+  "expected": "PROMOTIONAL",
+  "unsub": true
+ },
+ {
+  "from": "Nykaa <hello@nykaa.com>",
+  "subject": "Your beauty box: flat 30% discount",
+  "body": "Exclusive discount on skincare. Offer valid till Sunday.",
+  "expected": "PROMOTIONAL",
+  "promoTab": true,
+  "unsub": true
+ },
+ {
+  "from": "MakeMyTrip <offers@makemytrip.com>",
+  "subject": "Weekend getaway deals from Bengaluru",
+  "body": "Flights from 2,999. Book now and save with coupon WEEKEND.",
+  "expected": "PROMOTIONAL",
+  "promoTab": true,
+  "unsub": true
+ },
+ {
+  "from": "Swiggy <noreply@swiggy.in>",
+  "subject": "Free delivery on your next order",
+  "body": "Use coupon FREEDEL. Limited time offer on all restaurants.",
+  "expected": "PROMOTIONAL",
+  "promoTab": true,
+  "unsub": true
+ },
+ {
+  "from": "AWS Events <events@amazon.com>",
+  "subject": "Join our free webinar on serverless",
+  "body": "Register for the webinar on Thursday. Unsubscribe if you no longer want these.",
+  "expected": "PROMOTIONAL",
+  "unsub": true
+ },
+ {
+  "from": "Decathlon <news@decathlon.in>",
+  "subject": "New arrivals and festive sale",
+  "body": "Discount on running shoes and fitness gear. Shop the sale.",
+  "expected": "PROMOTIONAL",
+  "promoTab": true,
+  "unsub": true
+ },
+ {
+  "from": "SBI Alerts <alerts@sbi-kyc-help.com>",
+  "subject": "Update your KYC within 24 hours",
+  "body": "Dear customer, your account will be blocked. Update KYC now: https://bit.ly/kyc-update",
+  "expected": "DOUBTFUL"
+ },
+ {
+  "from": "PayPal Support <security@paypa1-verify.ru>",
+  "subject": "Urgent action: account suspended",
+  "body": "Verify your account within 24 hours: http://192.168.4.4/paypal/login and confirm your password.",
+  "expected": "DOUBTFUL"
+ },
+ {
+  "from": "Netflix Support <support@netflix-secure-login.xyz>",
+  "subject": "Your account is suspended",
+  "body": "Unusual activity detected. Verify your account within 24 hours: https://tinyurl.com/nf-verify",
+  "expected": "DOUBTFUL"
+ },
+ {
+  "from": "India Post <track@indiapost-parcel.top>",
+  "subject": "Parcel held - pay customs fee",
+  "body": "Your parcel is held. Pay the fee within 24 hours: http://45.33.12.9/pay and enter your card number.",
+  "expected": "DOUBTFUL"
+ },
+ {
+  "from": "HDFC Bank <support@hdfc-secure-update.com>",
+  "subject": "Confirm your password to avoid suspension",
+  "body": "Your account has been locked. Confirm your password immediately: https://bit.ly/hdfc-unlock",
+  "expected": "DOUBTFUL"
+ },
+ {
+  "from": "Microsoft Team <no-reply@ms-support-alert.xyz>",
+  "subject": "Unusual sign-in activity on your account",
+  "body": "Verify your identity within 24 hours: https://cutt.ly/ms-verify or your account will be suspended.",
+  "expected": "DOUBTFUL"
+ },
+ {
+  "from": "Amazon Security <alert@amazon-orders-help.top>",
+  "subject": "Your order is on hold - action required",
+  "body": "Urgent action required. Update your payment details: https://rb.gy/amz-pay and enter your card number.",
+  "expected": "DOUBTFUL"
+ },
+ {
+  "from": "Prize Desk <winner@lucky-draws.top>",
+  "subject": "You have won 5,00,000 claim your prize",
+  "body": "Congratulations! You have won the lottery. Send your bank details.",
+  "expected": "TRASH",
+  "spam": true
+ },
+ {
+  "from": "Cash Rewards <promo@win-now.top>",
+  "subject": "Congratulations you won a free iPhone",
+  "body": "You have won! Claim your prize today.",
+  "expected": "TRASH",
+  "spam": true
+ },
+ {
+  "from": "Pharma Deals <sales@cheap-meds.top>",
+  "subject": "Cheap viagra no prescription",
+  "body": "Best prices on viagra and more. Order now, no prescription needed.",
+  "expected": "TRASH",
+  "spam": true
+ },
+ {
+  "from": "Casino Royal <vip@bet-big.top>",
+  "subject": "Free spins at the casino",
+  "body": "Join the casino today and get 200 free spins. Deposit now.",
+  "expected": "TRASH",
+  "spam": true
+ },
+ {
+  "from": "Crypto Gains <hello@coin-boost.top>",
+  "subject": "Crypto giveaway double your bitcoin",
+  "body": "Send 0.1 BTC and receive 0.2 back. Limited crypto giveaway.",
+  "expected": "TRASH",
+  "spam": true
+ },
+ {
+  "from": "Easy Money <jobs@earn-fast.top>",
+  "subject": "Work from home and earn 50,000 weekly",
+  "body": "Work from home and earn big money. No experience needed.",
+  "expected": "TRASH",
+  "spam": true
+ },
+ {
+  "from": "SEO Guru <rank@seo-boost.top>",
+  "subject": "Rank #1 on Google in 7 days",
+  "body": "We guarantee first page ranking. Reply now for our special package.",
+  "expected": "TRASH",
+  "spam": true
+ },
+ {
+  "from": "Lottery Board <office@intl-lottery.top>",
+  "subject": "Lottery winner notification",
+  "body": "You have won the international lottery. Claim your prize by sending your details.",
+  "expected": "TRASH"
+ }
+]
